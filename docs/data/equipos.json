@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:29:00+01:00",
+  "updated": "2026-11-29T18:41:00+01:00",
   "teams": {
     "STOP BIOGÁS TOBARRA": {
       "pj": 9,
@@ -180,10 +180,10 @@
       ]
     },
     "CB ARIDANE": {
-      "pj": 8,
-      "pg": 4,
-      "pf": 646,
-      "pc": 608,
+      "pj": 9,
+      "pg": 5,
+      "pf": 715,
+      "pc": 671,
       "games": [
         {
           "j": 1,
@@ -216,118 +216,122 @@
         {
           "j": 8,
           "p": "2537076"
+        },
+        {
+          "j": 9,
+          "p": "2537086"
         }
       ],
       "players": [
         {
           "n": "GONZÁLEZ CHÁVEZ, JAVIER",
           "d": "7",
-          "pj": 7,
-          "sec": 10595,
-          "pts": 93,
-          "reb": 23,
-          "ast": 17,
-          "rob": 12,
-          "val": 103
+          "pj": 8,
+          "sec": 12049,
+          "pts": 106,
+          "reb": 28,
+          "ast": 23,
+          "rob": 14,
+          "val": 126
         },
         {
           "n": "BALSELLS PLAZA, ORIOL",
           "d": "10",
-          "pj": 8,
-          "sec": 11416,
-          "pts": 98,
-          "reb": 27,
-          "ast": 38,
-          "rob": 8,
-          "val": 119
+          "pj": 9,
+          "sec": 12724,
+          "pts": 105,
+          "reb": 29,
+          "ast": 41,
+          "rob": 9,
+          "val": 124
         },
         {
           "n": "GUEYE, SERIGNE MODOU",
           "d": "11",
-          "pj": 8,
-          "sec": 9651,
-          "pts": 85,
-          "reb": 52,
-          "ast": 4,
-          "rob": 10,
-          "val": 92
+          "pj": 9,
+          "sec": 10931,
+          "pts": 94,
+          "reb": 58,
+          "ast": 6,
+          "rob": 11,
+          "val": 106
         },
         {
           "n": "JIMÉNEZ BARRETO, ALEJANDRO",
           "d": "12",
-          "pj": 8,
-          "sec": 6709,
-          "pts": 33,
-          "reb": 14,
-          "ast": 3,
+          "pj": 9,
+          "sec": 7660,
+          "pts": 41,
+          "reb": 19,
+          "ast": 5,
           "rob": 1,
-          "val": 15
+          "val": 24
         },
         {
           "n": "CARRAL ESCUDERO, GONZALO",
           "d": "13",
-          "pj": 8,
-          "sec": 8757,
-          "pts": 38,
-          "reb": 17,
-          "ast": 8,
-          "rob": 3,
-          "val": 11
+          "pj": 9,
+          "sec": 9281,
+          "pts": 40,
+          "reb": 19,
+          "ast": 9,
+          "rob": 4,
+          "val": 16
         },
         {
           "n": "VIDAL RODRIGUEZ, ENRIQUE",
           "d": "14",
-          "pj": 8,
-          "sec": 9520,
-          "pts": 48,
-          "reb": 15,
-          "ast": 7,
-          "rob": 14,
-          "val": 45
+          "pj": 9,
+          "sec": 10859,
+          "pts": 52,
+          "reb": 19,
+          "ast": 9,
+          "rob": 15,
+          "val": 48
         },
         {
           "n": "MEJÍA ACOSTA , GERARD",
           "d": "20",
-          "pj": 8,
-          "sec": 11673,
-          "pts": 102,
-          "reb": 57,
+          "pj": 9,
+          "sec": 12793,
+          "pts": 108,
+          "reb": 63,
           "ast": 9,
           "rob": 9,
-          "val": 110
+          "val": 111
         },
         {
           "n": "VIDAL RODRIGUEZ, ALBERTO",
           "d": "21",
-          "pj": 6,
-          "sec": 5187,
-          "pts": 27,
-          "reb": 19,
+          "pj": 7,
+          "sec": 6192,
+          "pts": 29,
+          "reb": 24,
           "ast": 1,
-          "rob": 2,
-          "val": 17
+          "rob": 4,
+          "val": 22
         },
         {
           "n": "MENDES KOVACS, KRISTIAN HENDRIX",
           "d": "22",
-          "pj": 8,
-          "sec": 8952,
-          "pts": 34,
-          "reb": 24,
-          "ast": 14,
-          "rob": 10,
+          "pj": 9,
+          "sec": 9830,
+          "pts": 39,
+          "reb": 27,
+          "ast": 15,
+          "rob": 11,
           "val": 9
         },
         {
           "n": "BOUNDI, TAHIROU DICKO",
           "d": "34",
-          "pj": 8,
-          "sec": 10800,
-          "pts": 70,
-          "reb": 57,
-          "ast": 6,
+          "pj": 9,
+          "sec": 12195,
+          "pts": 80,
+          "reb": 62,
+          "ast": 7,
           "rob": 9,
-          "val": 109
+          "val": 118
         },
         {
           "n": "MATÍAS RODRÍGUEZ, GABRIEL",
@@ -343,13 +347,13 @@
         {
           "n": "PILSCIKOVS, MARKUSS",
           "d": "0",
-          "pj": 5,
-          "sec": 4111,
-          "pts": 18,
+          "pj": 6,
+          "sec": 4857,
+          "pts": 21,
           "reb": 5,
           "ast": 2,
           "rob": 2,
-          "val": 12
+          "val": 9
         },
         {
           "n": "BATISTA GOMEZ, OSCAR",
@@ -2675,10 +2679,10 @@
       ]
     },
     "ARISTOS PARTIZÁN DE FUENLABRADA": {
-      "pj": 8,
+      "pj": 9,
       "pg": 1,
-      "pf": 574,
-      "pc": 660,
+      "pf": 637,
+      "pc": 729,
       "games": [
         {
           "j": 1,
@@ -2711,19 +2715,23 @@
         {
           "j": 8,
           "p": "2537075"
+        },
+        {
+          "j": 9,
+          "p": "2537086"
         }
       ],
       "players": [
         {
           "n": "DOMENECH ANTE, ELOY",
           "d": "1",
-          "pj": 5,
-          "sec": 7729,
-          "pts": 50,
-          "reb": 15,
-          "ast": 9,
+          "pj": 6,
+          "sec": 9778,
+          "pts": 59,
+          "reb": 24,
+          "ast": 10,
           "rob": 10,
-          "val": 33
+          "val": 41
         },
         {
           "n": "RODRIGUEZ HERRERO, SERGIO",
@@ -2739,24 +2747,24 @@
         {
           "n": "OKITO KANYINDA, CHRIST",
           "d": "4",
-          "pj": 8,
-          "sec": 12283,
-          "pts": 104,
-          "reb": 67,
+          "pj": 9,
+          "sec": 14077,
+          "pts": 110,
+          "reb": 74,
           "ast": 9,
           "rob": 9,
-          "val": 126
+          "val": 131
         },
         {
           "n": "ARCONES DURAND, ALEJANDRO",
           "d": "5",
-          "pj": 8,
-          "sec": 11922,
-          "pts": 62,
-          "reb": 17,
-          "ast": 25,
-          "rob": 16,
-          "val": 59
+          "pj": 9,
+          "sec": 13631,
+          "pts": 77,
+          "reb": 19,
+          "ast": 28,
+          "rob": 20,
+          "val": 76
         },
         {
           "n": "DÍAZ HERMIDA, MATEO",
@@ -2772,35 +2780,35 @@
         {
           "n": "RUPÉREZ VÁZQUEZ, ANDRÉS",
           "d": "7",
-          "pj": 7,
-          "sec": 9511,
-          "pts": 73,
-          "reb": 13,
-          "ast": 12,
-          "rob": 4,
-          "val": 37
+          "pj": 8,
+          "sec": 10985,
+          "pts": 85,
+          "reb": 18,
+          "ast": 14,
+          "rob": 7,
+          "val": 51
         },
         {
           "n": "GRAU MAESO, MARC",
           "d": "8",
-          "pj": 8,
-          "sec": 6477,
-          "pts": 26,
-          "reb": 14,
+          "pj": 9,
+          "sec": 6869,
+          "pts": 28,
+          "reb": 17,
           "ast": 11,
           "rob": 3,
-          "val": 45
+          "val": 50
         },
         {
           "n": "FOLE MEDINA, SERGIO AARON",
           "d": "9",
-          "pj": 8,
-          "sec": 10059,
-          "pts": 65,
-          "reb": 35,
-          "ast": 6,
-          "rob": 9,
-          "val": 77
+          "pj": 9,
+          "sec": 11306,
+          "pts": 76,
+          "reb": 38,
+          "ast": 7,
+          "rob": 11,
+          "val": 86
         },
         {
           "n": "GOMEZ FRAILE, ADRIAN",
@@ -2816,21 +2824,21 @@
         {
           "n": "SANCHEZ PEREZ, DIEGO",
           "d": "14",
-          "pj": 8,
-          "sec": 13038,
-          "pts": 76,
-          "reb": 55,
-          "ast": 20,
-          "rob": 13,
-          "val": 85
+          "pj": 9,
+          "sec": 14583,
+          "pts": 82,
+          "reb": 63,
+          "ast": 21,
+          "rob": 16,
+          "val": 86
         },
         {
           "n": "MORENO FELIPE, RODRIGO",
           "d": "12",
-          "pj": 8,
-          "sec": 5193,
+          "pj": 9,
+          "sec": 5799,
           "pts": 25,
-          "reb": 18,
+          "reb": 20,
           "ast": 3,
           "rob": 2,
           "val": 30
@@ -2849,13 +2857,13 @@
         {
           "n": "TUSAMBA SOLIS, JOSEPH LION",
           "d": "2",
-          "pj": 5,
-          "sec": 5022,
-          "pts": 29,
-          "reb": 7,
-          "ast": 3,
+          "pj": 6,
+          "sec": 6206,
+          "pts": 31,
+          "reb": 12,
+          "ast": 4,
           "rob": 5,
-          "val": 11
+          "val": 10
         },
         {
           "n": "GOMEZ BLANCO, IVAN",
