@@ -1,7 +1,7 @@
 {
   "team": "EL VENTERO CBV",
   "competition": "Tercera FEB · Grupo B-A · 2026/27",
-  "updated": "2026-12-06T17:59:00+01:00",
+  "updated": "2026-12-07T00:15:00+01:00",
   "homeVenue": "Pabellón Municipal del Barrio de los Pintores, Villarrobledo",
   "short": {
     "AG MOVIALSA QUALITYSPORT CRIPTANA": "Criptana",
@@ -2146,33 +2146,44 @@
     "2027-04-17"
   ],
   "standings": {
-    "updated": "2026-12-06T00:10:00+01:00",
+    "updated": "2026-12-07T00:15:00+01:00",
     "jornada": "Jornada 10(06/12/2026)",
     "rows": [
       {
         "pos": 1,
         "team": "FUNDACION GLOBALCAJA LA RODA",
-        "pj": 9,
-        "pg": 8,
+        "pj": 10,
+        "pg": 9,
         "pp": 1,
-        "pf": 740,
-        "pc": 624,
-        "pt": 116,
-        "racha": "88,9%"
+        "pf": 816,
+        "pc": 688,
+        "pt": 128,
+        "racha": "90,0%"
       },
       {
         "pos": 2,
         "team": "C.B. DADARMO DE GÜIMAR",
-        "pj": 9,
+        "pj": 10,
         "pg": 8,
-        "pp": 1,
-        "pf": 714,
-        "pc": 631,
-        "pt": 83,
-        "racha": "88,9%"
+        "pp": 2,
+        "pf": 783,
+        "pc": 707,
+        "pt": 76,
+        "racha": "80,0%"
       },
       {
         "pos": 3,
+        "team": "EL VENTERO CBV",
+        "pj": 10,
+        "pg": 7,
+        "pp": 3,
+        "pf": 725,
+        "pc": 675,
+        "pt": 50,
+        "racha": "70,0%"
+      },
+      {
+        "pos": 4,
         "team": "C.B. LAS ROZAS",
         "pj": 10,
         "pg": 7,
@@ -2183,7 +2194,7 @@
         "racha": "70,0%"
       },
       {
-        "pos": 4,
+        "pos": 5,
         "team": "ZENTRO BASKET MADRID",
         "pj": 9,
         "pg": 6,
@@ -2194,29 +2205,7 @@
         "racha": "66,7%"
       },
       {
-        "pos": 5,
-        "team": "EL VENTERO CBV",
-        "pj": 9,
-        "pg": 6,
-        "pp": 3,
-        "pf": 636,
-        "pc": 597,
-        "pt": 39,
-        "racha": "66,7%"
-      },
-      {
         "pos": 6,
-        "team": "CB ARIDANE",
-        "pj": 9,
-        "pg": 5,
-        "pp": 4,
-        "pf": 715,
-        "pc": 671,
-        "pt": 44,
-        "racha": "55,6%"
-      },
-      {
-        "pos": 7,
         "team": "BASKET GLOBALCAJA QUINTANAR",
         "pj": 10,
         "pg": 5,
@@ -2224,6 +2213,17 @@
         "pf": 774,
         "pc": 694,
         "pt": 80,
+        "racha": "50,0%"
+      },
+      {
+        "pos": 7,
+        "team": "CB ARIDANE",
+        "pj": 10,
+        "pg": 5,
+        "pp": 5,
+        "pf": 779,
+        "pc": 747,
+        "pt": 32,
         "racha": "50,0%"
       },
       {
@@ -2251,13 +2251,13 @@
       {
         "pos": 10,
         "team": "CESUR DISTRITO OLIMPICO",
-        "pj": 9,
+        "pj": 10,
         "pg": 4,
-        "pp": 5,
-        "pf": 681,
-        "pc": 688,
-        "pt": -7,
-        "racha": "44,4%"
+        "pp": 6,
+        "pf": 759,
+        "pc": 777,
+        "pt": -18,
+        "racha": "40,0%"
       },
       {
         "pos": 11,
@@ -2283,6 +2283,17 @@
       },
       {
         "pos": 13,
+        "team": "QUALIS C.B VILLA DE VALDEMORO",
+        "pj": 10,
+        "pg": 2,
+        "pp": 8,
+        "pf": 729,
+        "pc": 854,
+        "pt": -125,
+        "racha": "20,0%"
+      },
+      {
+        "pos": 14,
         "team": "ARISTOS PARTIZÁN DE FUENLABRADA",
         "pj": 9,
         "pg": 1,
@@ -2290,17 +2301,6 @@
         "pf": 637,
         "pc": 729,
         "pt": -92,
-        "racha": "11,1%"
-      },
-      {
-        "pos": 14,
-        "team": "QUALIS C.B VILLA DE VALDEMORO",
-        "pj": 9,
-        "pg": 1,
-        "pp": 8,
-        "pf": 653,
-        "pc": 785,
-        "pt": -132,
         "racha": "11,1%"
       }
     ]
