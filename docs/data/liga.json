@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:10:00+01:00",
+  "updated": "2026-12-06T17:59:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -746,9 +746,9 @@
           "ko": "2026-12-06T12:00:00+01:00",
           "home": "CB ARIDANE",
           "away": "FUNDACION GLOBALCAJA LA RODA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 64,
+          "sa": 76,
+          "st": "final",
           "venue": "PABELLÓN SEVERO RODRÍGUEZ, Llanos de Aridane, Los (Santa Cruz de Tenerife)"
         },
         {
@@ -756,9 +756,9 @@
           "ko": "2026-12-06T12:00:00+01:00",
           "home": "EL VENTERO CBV",
           "away": "CESUR DISTRITO OLIMPICO",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 89,
+          "sa": 78,
+          "st": "final",
           "venue": "Pabellón Municipal del Barrio de los Pintores, Villarrobledo (Albacete)"
         },
         {
@@ -766,9 +766,9 @@
           "ko": "2026-12-06T15:30:00+01:00",
           "home": "QUALIS C.B VILLA DE VALDEMORO",
           "away": "C.B. DADARMO DE GÜIMAR",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 76,
+          "sa": 69,
+          "st": "final",
           "venue": "JESUS ESPAÑA, PABELLON, Valdemoro (Madrid)"
         },
         {
