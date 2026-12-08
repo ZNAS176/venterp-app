@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:59:00+01:00",
+  "updated": "2026-12-08T21:16:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -776,9 +776,9 @@
           "ko": "2026-12-08T12:45:00+01:00",
           "home": "ZENTRO BASKET MADRID",
           "away": "ARISTOS PARTIZÁN DE FUENLABRADA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 84,
+          "sa": 54,
+          "st": "final",
           "venue": "ANTONIO DIAZ MIGUEL, PDVO. MPAL., Madrid (Madrid)"
         }
       ]
