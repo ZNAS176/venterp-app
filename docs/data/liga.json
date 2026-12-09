@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:16:00+01:00",
+  "updated": "2026-12-09T21:38:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -848,7 +848,7 @@
         },
         {
           "p": "2537099",
-          "ko": "2026-12-13T13:30:00+01:00",
+          "ko": "2026-12-13T16:00:00+01:00",
           "home": "ARISTOS PARTIZÁN DE FUENLABRADA",
           "away": "STOP BIOGÁS TOBARRA",
           "sh": null,
@@ -869,7 +869,7 @@
           "sh": null,
           "sa": null,
           "st": "pendiente",
-          "venue": null
+          "venue": "Pabellón de la Granja, Tobarra (Albacete)"
         },
         {
           "p": "2537108",
@@ -879,17 +879,7 @@
           "sh": null,
           "sa": null,
           "st": "pendiente",
-          "venue": null
-        },
-        {
-          "p": "2537106",
-          "ko": "2026-12-19T19:00:00+01:00",
-          "home": "BASKET GLOBALCAJA QUINTANAR",
-          "away": "C. D. MENSAJERO ISLA DE LA PALMA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
-          "venue": null
+          "venue": "SAN BLAS, PDVO. MPAL., Madrid (Madrid)"
         },
         {
           "p": "2537102",
@@ -899,17 +889,7 @@
           "sh": null,
           "sa": null,
           "st": "pendiente",
-          "venue": null
-        },
-        {
-          "p": "2537103",
-          "ko": "2026-12-19T20:15:00+01:00",
-          "home": "ZENTRO BASKET MADRID",
-          "away": "C.B. LAS ROZAS",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
-          "venue": null
+          "venue": "Pabellón Municipal de Criptana, Campo de Criptana (Ciudad Real)"
         },
         {
           "p": "2537105",
@@ -919,7 +899,27 @@
           "sh": null,
           "sa": null,
           "st": "pendiente",
-          "venue": null
+          "venue": "JESUS ESPAÑA, PABELLON, Valdemoro (Madrid)"
+        },
+        {
+          "p": "2537103",
+          "ko": "2026-12-19T20:45:00+01:00",
+          "home": "ZENTRO BASKET MADRID",
+          "away": "C.B. LAS ROZAS",
+          "sh": null,
+          "sa": null,
+          "st": "pendiente",
+          "venue": "ANTONIO DIAZ MIGUEL, PDVO. MPAL., Madrid (Madrid)"
+        },
+        {
+          "p": "2537106",
+          "ko": "2026-12-20T11:00:00+01:00",
+          "home": "BASKET GLOBALCAJA QUINTANAR",
+          "away": "C. D. MENSAJERO ISLA DE LA PALMA",
+          "sh": null,
+          "sa": null,
+          "st": "pendiente",
+          "venue": "PABELLÓN ANGEL LANCHO, Quintanar del Rey (Cuenca)"
         },
         {
           "p": "2537107",
