@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T03:46:00+01:00",
+  "updated": "2026-12-13T18:25:00+01:00",
   "teams": {
     "STOP BIOGÁS TOBARRA": {
-      "pj": 10,
-      "pg": 5,
-      "pf": 739,
-      "pc": 713,
+      "pj": 11,
+      "pg": 6,
+      "pf": 818,
+      "pc": 788,
       "games": [
         {
           "j": 1,
@@ -46,74 +46,78 @@
         {
           "j": 10,
           "p": "2537091"
+        },
+        {
+          "j": 11,
+          "p": "2537099"
         }
       ],
       "players": [
         {
           "n": "ROMERO GARCIA, ALEJANDRO",
           "d": "1",
-          "pj": 7,
-          "sec": 4166,
+          "pj": 8,
+          "sec": 4544,
           "pts": 5,
           "reb": 5,
-          "ast": 3,
-          "rob": 2,
-          "val": -18
+          "ast": 4,
+          "rob": 3,
+          "val": -17
         },
         {
           "n": "MERKVILADZE, DEMETRE",
           "d": "3",
-          "pj": 10,
-          "sec": 17955,
-          "pts": 159,
-          "reb": 29,
-          "ast": 13,
+          "pj": 11,
+          "sec": 19107,
+          "pts": 167,
+          "reb": 30,
+          "ast": 15,
           "rob": 9,
-          "val": 112
+          "val": 117
         },
         {
           "n": "SOLNTSEV REMIRO, IVAN",
           "d": "4",
-          "pj": 10,
-          "sec": 11726,
-          "pts": 43,
-          "reb": 24,
-          "ast": 9,
-          "rob": 7,
-          "val": 23
+          "pj": 11,
+          "sec": 13437,
+          "pts": 50,
+          "reb": 25,
+          "ast": 11,
+          "rob": 8,
+          "val": 27
         },
         {
           "n": "NDIAYE, FALLOU",
           "d": "22",
-          "pj": 10,
-          "sec": 12926,
-          "pts": 61,
-          "reb": 75,
-          "ast": 5,
-          "rob": 4,
-          "val": 87
+          "pj": 11,
+          "sec": 14342,
+          "pts": 71,
+          "reb": 88,
+          "ast": 6,
+          "rob": 6,
+          "val": 110
         },
         {
           "n": "SÁEZ GONZÁLEZ, JUAN",
           "d": "13",
-          "pj": 10,
-          "sec": 15159,
-          "pts": 70,
-          "reb": 33,
+          "pj": 11,
+          "sec": 16669,
+          "pts": 75,
+          "reb": 37,
           "ast": 12,
-          "rob": 4,
-          "val": 44
+          "rob": 5,
+          "val": 49
         },
         {
           "n": "SAIZ-BUSTAMANTE GOMEZ, HECTOR",
           "d": "23",
-          "pj": 10,
-          "sec": 10396,
-          "pts": 110,
-          "reb": 28,
-          "ast": 19,
-          "rob": 16,
-          "val": 67
+          "pj": 11,
+          "sec": 12246,
+          "pts": 130,
+          "reb": 29,
+          "ast": 24,
+          "rob": 18,
+          "val": 84
         },
         {
           "n": "RAMÓN FERNÁNDEZ, ESTEBAN",
@@ -140,24 +144,24 @@
         {
           "n": "NVE MALEVA, LUIS JAVIER",
           "d": "34",
-          "pj": 10,
-          "sec": 12170,
-          "pts": 87,
-          "reb": 73,
-          "ast": 6,
-          "rob": 16,
+          "pj": 11,
+          "sec": 14020,
+          "pts": 92,
+          "reb": 77,
+          "ast": 8,
+          "rob": 17,
           "val": 128
         },
         {
           "n": "PUJADAS TARRADELLAS, ALEIX",
           "d": "5",
-          "pj": 8,
-          "sec": 14799,
-          "pts": 133,
-          "reb": 23,
-          "ast": 29,
-          "rob": 19,
-          "val": 168
+          "pj": 9,
+          "sec": 16932,
+          "pts": 157,
+          "reb": 30,
+          "ast": 30,
+          "rob": 20,
+          "val": 189
         },
         {
           "n": "DEUS VERA, RODRIGO",
@@ -2856,10 +2860,10 @@
       ]
     },
     "ARISTOS PARTIZÁN DE FUENLABRADA": {
-      "pj": 10,
+      "pj": 11,
       "pg": 1,
-      "pf": 691,
-      "pc": 813,
+      "pf": 766,
+      "pc": 892,
       "games": [
         {
           "j": 1,
@@ -2900,41 +2904,45 @@
         {
           "j": 10,
           "p": "2537090"
+        },
+        {
+          "j": 11,
+          "p": "2537099"
         }
       ],
       "players": [
         {
           "n": "DOMENECH ANTE, ELOY",
           "d": "1",
-          "pj": 7,
-          "sec": 11549,
-          "pts": 64,
-          "reb": 25,
-          "ast": 14,
-          "rob": 14,
-          "val": 43
+          "pj": 8,
+          "sec": 13240,
+          "pts": 87,
+          "reb": 33,
+          "ast": 17,
+          "rob": 15,
+          "val": 70
         },
         {
           "n": "RODRIGUEZ HERRERO, SERGIO",
-          "d": "13",
-          "pj": 3,
-          "sec": 981,
+          "d": "23",
+          "pj": 4,
+          "sec": 1281,
           "pts": 1,
-          "reb": 0,
+          "reb": 1,
           "ast": 3,
           "rob": 0,
-          "val": -5
+          "val": -6
         },
         {
           "n": "OKITO KANYINDA, CHRIST",
           "d": "4",
-          "pj": 10,
-          "sec": 15822,
-          "pts": 122,
-          "reb": 85,
-          "ast": 10,
+          "pj": 11,
+          "sec": 17264,
+          "pts": 128,
+          "reb": 86,
+          "ast": 12,
           "rob": 10,
-          "val": 143
+          "val": 148
         },
         {
           "n": "ARCONES DURAND, ALEJANDRO",
@@ -2961,13 +2969,13 @@
         {
           "n": "RUPÉREZ VÁZQUEZ, ANDRÉS",
           "d": "7",
-          "pj": 9,
-          "sec": 12530,
-          "pts": 95,
-          "reb": 20,
-          "ast": 15,
-          "rob": 7,
-          "val": 55
+          "pj": 10,
+          "sec": 14464,
+          "pts": 114,
+          "reb": 24,
+          "ast": 16,
+          "rob": 8,
+          "val": 75
         },
         {
           "n": "GRAU MAESO, MARC",
@@ -2983,13 +2991,13 @@
         {
           "n": "FOLE MEDINA, SERGIO AARON",
           "d": "9",
-          "pj": 10,
-          "sec": 12557,
-          "pts": 81,
-          "reb": 42,
+          "pj": 11,
+          "sec": 13115,
+          "pts": 84,
+          "reb": 47,
           "ast": 7,
-          "rob": 12,
-          "val": 90
+          "rob": 13,
+          "val": 94
         },
         {
           "n": "GOMEZ FRAILE, ADRIAN",
@@ -3005,13 +3013,13 @@
         {
           "n": "SANCHEZ PEREZ, DIEGO",
           "d": "14",
-          "pj": 10,
-          "sec": 15707,
-          "pts": 84,
-          "reb": 67,
-          "ast": 22,
-          "rob": 18,
-          "val": 89
+          "pj": 11,
+          "sec": 16958,
+          "pts": 89,
+          "reb": 70,
+          "ast": 23,
+          "rob": 19,
+          "val": 91
         },
         {
           "n": "MORENO FELIPE, RODRIGO",
@@ -3038,13 +3046,13 @@
         {
           "n": "TUSAMBA SOLIS, JOSEPH LION",
           "d": "2",
-          "pj": 7,
-          "sec": 7766,
-          "pts": 34,
+          "pj": 8,
+          "sec": 8786,
+          "pts": 37,
           "reb": 18,
           "ast": 4,
           "rob": 6,
-          "val": 12
+          "val": 13
         },
         {
           "n": "GOMEZ BLANCO, IVAN",
@@ -3060,13 +3068,24 @@
         {
           "n": "FIELDS, TREYDEL ROSS",
           "d": "11",
-          "pj": 1,
-          "sec": 1006,
-          "pts": 8,
-          "reb": 4,
-          "ast": 0,
+          "pj": 2,
+          "sec": 2947,
+          "pts": 17,
+          "reb": 12,
+          "ast": 1,
           "rob": 0,
-          "val": -2
+          "val": 0
+        },
+        {
+          "n": "LAROUSSE, CURTIS",
+          "d": "13",
+          "pj": 1,
+          "sec": 1863,
+          "pts": 7,
+          "reb": 6,
+          "ast": 3,
+          "rob": 0,
+          "val": 8
         }
       ]
     }

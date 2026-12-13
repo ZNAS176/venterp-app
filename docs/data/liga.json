@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:46:00+01:00",
+  "updated": "2026-12-13T18:25:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -851,9 +851,9 @@
           "ko": "2026-12-13T16:00:00+01:00",
           "home": "ARISTOS PARTIZÁN DE FUENLABRADA",
           "away": "STOP BIOGÁS TOBARRA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 75,
+          "sa": 79,
+          "st": "final",
           "venue": "POLIDEPORTIVO FERNANDO MARTÍN, Fuenlabrada (Madrid)"
         }
       ]
