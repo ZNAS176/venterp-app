@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:44:00+01:00",
+  "updated": "2026-12-19T23:56:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -876,9 +876,9 @@
           "ko": "2026-12-19T20:00:00+01:00",
           "home": "AG MOVIALSA QUALITYSPORT CRIPTANA",
           "away": "CB ARIDANE",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 71,
+          "sa": 77,
+          "st": "final",
           "venue": "Pabellón Municipal de Criptana, Campo de Criptana (Ciudad Real)"
         },
         {
@@ -886,9 +886,9 @@
           "ko": "2026-12-19T20:30:00+01:00",
           "home": "QUALIS C.B VILLA DE VALDEMORO",
           "away": "ARISTOS PARTIZÁN DE FUENLABRADA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 73,
+          "sa": 69,
+          "st": "final",
           "venue": "JESUS ESPAÑA, PABELLON, Valdemoro (Madrid)"
         },
         {
@@ -896,9 +896,9 @@
           "ko": "2026-12-19T20:45:00+01:00",
           "home": "ZENTRO BASKET MADRID",
           "away": "C.B. LAS ROZAS",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 84,
+          "sa": 83,
+          "st": "final",
           "venue": "ANTONIO DIAZ MIGUEL, PDVO. MPAL., Madrid (Madrid)"
         },
         {
@@ -906,9 +906,9 @@
           "ko": "2026-12-19T21:30:00+01:00",
           "home": "CESUR DISTRITO OLIMPICO",
           "away": "EB FELIPE ANTÓN",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 76,
+          "sa": 97,
+          "st": "final",
           "venue": "SAN BLAS, PDVO. MPAL., Madrid (Madrid)"
         },
         {
