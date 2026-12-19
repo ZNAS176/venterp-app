@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T09:01:00+01:00",
+  "updated": "2026-12-19T20:44:00+01:00",
   "teams": {
     "STOP BIOGÁS TOBARRA": {
-      "pj": 11,
-      "pg": 6,
-      "pf": 818,
-      "pc": 788,
+      "pj": 12,
+      "pg": 7,
+      "pf": 894,
+      "pc": 842,
       "games": [
         {
           "j": 1,
@@ -50,80 +50,84 @@
         {
           "j": 11,
           "p": "2537099"
+        },
+        {
+          "j": 12,
+          "p": "2537104"
         }
       ],
       "players": [
         {
           "n": "ROMERO GARCIA, ALEJANDRO",
           "d": "1",
-          "pj": 8,
-          "sec": 4544,
+          "pj": 9,
+          "sec": 4970,
           "pts": 5,
-          "reb": 5,
-          "ast": 4,
+          "reb": 6,
+          "ast": 5,
           "rob": 3,
-          "val": -17
+          "val": -19
         },
         {
           "n": "MERKVILADZE, DEMETRE",
           "d": "3",
-          "pj": 11,
-          "sec": 19107,
-          "pts": 167,
-          "reb": 30,
-          "ast": 15,
+          "pj": 12,
+          "sec": 21259,
+          "pts": 183,
+          "reb": 36,
+          "ast": 16,
           "rob": 9,
-          "val": 117
+          "val": 130
         },
         {
           "n": "SOLNTSEV REMIRO, IVAN",
           "d": "4",
-          "pj": 11,
-          "sec": 13437,
-          "pts": 50,
-          "reb": 25,
-          "ast": 11,
-          "rob": 8,
-          "val": 27
+          "pj": 12,
+          "sec": 15154,
+          "pts": 61,
+          "reb": 31,
+          "ast": 12,
+          "rob": 9,
+          "val": 40
         },
         {
           "n": "NDIAYE, FALLOU",
           "d": "22",
-          "pj": 11,
-          "sec": 14342,
-          "pts": 71,
-          "reb": 88,
-          "ast": 6,
+          "pj": 12,
+          "sec": 15525,
+          "pts": 78,
+          "reb": 90,
+          "ast": 7,
           "rob": 6,
-          "val": 110
+          "val": 112
         },
         {
           "n": "SÁEZ GONZÁLEZ, JUAN",
           "d": "13",
-          "pj": 11,
-          "sec": 16669,
-          "pts": 75,
-          "reb": 37,
-          "ast": 12,
-          "rob": 5,
-          "val": 49
+          "pj": 12,
+          "sec": 18696,
+          "pts": 84,
+          "reb": 44,
+          "ast": 16,
+          "rob": 6,
+          "val": 63
         },
         {
           "n": "SAIZ-BUSTAMANTE GOMEZ, HECTOR",
           "d": "23",
-          "pj": 11,
-          "sec": 12246,
-          "pts": 130,
-          "reb": 29,
-          "ast": 24,
-          "rob": 18,
-          "val": 84
+          "pj": 12,
+          "sec": 13064,
+          "pts": 138,
+          "reb": 33,
+          "ast": 25,
+          "rob": 23,
+          "val": 92
         },
         {
           "n": "RAMÓN FERNÁNDEZ, ESTEBAN",
           "d": "26",
-          "pj": 8,
-          "sec": 6147,
+          "pj": 9,
+          "sec": 6303,
           "pts": 8,
           "reb": 13,
           "ast": 12,
@@ -144,24 +148,24 @@
         {
           "n": "NVE MALEVA, LUIS JAVIER",
           "d": "34",
-          "pj": 11,
-          "sec": 14020,
-          "pts": 92,
-          "reb": 77,
-          "ast": 8,
-          "rob": 17,
-          "val": 128
+          "pj": 12,
+          "sec": 15331,
+          "pts": 98,
+          "reb": 84,
+          "ast": 9,
+          "rob": 18,
+          "val": 139
         },
         {
           "n": "PUJADAS TARRADELLAS, ALEIX",
           "d": "5",
-          "pj": 9,
-          "sec": 16932,
-          "pts": 157,
-          "reb": 30,
-          "ast": 30,
-          "rob": 20,
-          "val": 189
+          "pj": 10,
+          "sec": 19142,
+          "pts": 176,
+          "reb": 34,
+          "ast": 36,
+          "rob": 22,
+          "val": 210
         },
         {
           "n": "DEUS VERA, RODRIGO",
@@ -582,10 +586,10 @@
       ]
     },
     "FUNDACION GLOBALCAJA LA RODA": {
-      "pj": 11,
+      "pj": 12,
       "pg": 10,
-      "pf": 893,
-      "pc": 758,
+      "pf": 947,
+      "pc": 834,
       "games": [
         {
           "j": 1,
@@ -630,63 +634,67 @@
         {
           "j": 11,
           "p": "2537100"
+        },
+        {
+          "j": 12,
+          "p": "2537104"
         }
       ],
       "players": [
         {
           "n": "AMANDIO, ERIC BRÁZ DE ASSIS",
           "d": "4",
-          "pj": 11,
-          "sec": 14123,
-          "pts": 169,
-          "reb": 44,
-          "ast": 31,
-          "rob": 11,
-          "val": 179
+          "pj": 12,
+          "sec": 15439,
+          "pts": 170,
+          "reb": 47,
+          "ast": 32,
+          "rob": 12,
+          "val": 173
         },
         {
           "n": "SEARA RODRIGUEZ, ARTURO",
           "d": "5",
-          "pj": 11,
-          "sec": 16394,
-          "pts": 154,
-          "reb": 23,
+          "pj": 12,
+          "sec": 18189,
+          "pts": 170,
+          "reb": 26,
           "ast": 23,
-          "rob": 15,
-          "val": 116
+          "rob": 16,
+          "val": 126
         },
         {
           "n": "IBAÑEZ TEJERO, JOSE LUIS",
           "d": "6",
-          "pj": 11,
-          "sec": 13553,
-          "pts": 104,
+          "pj": 12,
+          "sec": 15389,
+          "pts": 110,
           "reb": 29,
           "ast": 15,
           "rob": 8,
-          "val": 86
+          "val": 82
         },
         {
           "n": "BLAK MOLLER, RASMUS",
           "d": "9",
-          "pj": 11,
-          "sec": 19269,
-          "pts": 130,
-          "reb": 62,
+          "pj": 12,
+          "sec": 21402,
+          "pts": 149,
+          "reb": 70,
           "ast": 10,
-          "rob": 8,
-          "val": 160
+          "rob": 9,
+          "val": 180
         },
         {
           "n": "MIJE BENITEZ, MANUEL",
           "d": "12",
-          "pj": 11,
-          "sec": 13883,
-          "pts": 69,
-          "reb": 51,
-          "ast": 16,
-          "rob": 9,
-          "val": 87
+          "pj": 12,
+          "sec": 14993,
+          "pts": 71,
+          "reb": 55,
+          "ast": 17,
+          "rob": 12,
+          "val": 97
         },
         {
           "n": "LOPEZ USO, PEDRO",
@@ -702,24 +710,24 @@
         {
           "n": "THIAW, MODOU",
           "d": "18",
-          "pj": 11,
-          "sec": 10120,
-          "pts": 41,
-          "reb": 61,
+          "pj": 12,
+          "sec": 10916,
+          "pts": 43,
+          "reb": 67,
           "ast": 4,
-          "rob": 6,
-          "val": 70
+          "rob": 8,
+          "val": 79
         },
         {
           "n": "VIEYTES VERDU, MARC",
           "d": "19",
-          "pj": 11,
-          "sec": 11560,
+          "pj": 12,
+          "sec": 13257,
           "pts": 47,
-          "reb": 31,
-          "ast": 26,
-          "rob": 10,
-          "val": 58
+          "reb": 34,
+          "ast": 29,
+          "rob": 12,
+          "val": 60
         },
         {
           "n": "SOLA ARGEMI, JOAN",
@@ -746,24 +754,24 @@
         {
           "n": "NAVARRO ANTON, FERNANDO",
           "d": "1",
-          "pj": 5,
-          "sec": 415,
-          "pts": 7,
-          "reb": 1,
+          "pj": 6,
+          "sec": 528,
+          "pts": 10,
+          "reb": 2,
           "ast": 0,
           "rob": 0,
-          "val": 7
+          "val": 10
         },
         {
           "n": "VILLA, JUAN CRUZ",
           "d": "0",
-          "pj": 1,
-          "sec": 66,
+          "pj": 2,
+          "sec": 179,
           "pts": 3,
-          "reb": 0,
+          "reb": 1,
           "ast": 0,
           "rob": 0,
-          "val": 1
+          "val": -1
         },
         {
           "n": "SMITH-FJORDLAND, MATHEO",
@@ -779,13 +787,13 @@
         {
           "n": "DEUS VERA, RODRIGO",
           "d": "15",
-          "pj": 4,
-          "sec": 2384,
-          "pts": 12,
-          "reb": 15,
+          "pj": 5,
+          "sec": 3475,
+          "pts": 17,
+          "reb": 18,
           "ast": 3,
-          "rob": 3,
-          "val": 19
+          "rob": 4,
+          "val": 23
         }
       ]
     },

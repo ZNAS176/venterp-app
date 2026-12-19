@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:01:00+01:00",
+  "updated": "2026-12-19T20:44:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -866,9 +866,9 @@
           "ko": "2026-12-19T18:30:00+01:00",
           "home": "STOP BIOGÁS TOBARRA",
           "away": "FUNDACION GLOBALCAJA LA RODA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 76,
+          "sa": 54,
+          "st": "final",
           "venue": "Pabellón de la Granja, Tobarra (Albacete)"
         },
         {
