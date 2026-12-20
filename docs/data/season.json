@@ -1,7 +1,7 @@
 {
   "team": "EL VENTERO CBV",
   "competition": "Tercera FEB · Grupo B-A · 2026/27",
-  "updated": "2026-12-20T15:22:00+01:00",
+  "updated": "2026-12-21T00:04:00+01:00",
   "homeVenue": "Pabellón Municipal del Barrio de los Pintores, Villarrobledo",
   "short": {
     "AG MOVIALSA QUALITYSPORT CRIPTANA": "Criptana",
@@ -2511,7 +2511,7 @@
     "2027-04-17"
   ],
   "standings": {
-    "updated": "2026-12-19T23:56:00+01:00",
+    "updated": "2026-12-21T00:04:00+01:00",
     "jornada": "Jornada 12(20/12/2026)",
     "rows": [
       {
@@ -2527,17 +2527,6 @@
       },
       {
         "pos": 2,
-        "team": "C.B. DADARMO DE GÜIMAR",
-        "pj": 11,
-        "pg": 8,
-        "pp": 3,
-        "pf": 843,
-        "pc": 777,
-        "pt": 66,
-        "racha": "72,7%"
-      },
-      {
-        "pos": 3,
         "team": "ZENTRO BASKET MADRID",
         "pj": 12,
         "pg": 8,
@@ -2548,7 +2537,29 @@
         "racha": "66,7%"
       },
       {
+        "pos": 3,
+        "team": "EL VENTERO CBV",
+        "pj": 12,
+        "pg": 8,
+        "pp": 4,
+        "pf": 871,
+        "pc": 820,
+        "pt": 51,
+        "racha": "66,7%"
+      },
+      {
         "pos": 4,
+        "team": "C.B. DADARMO DE GÜIMAR",
+        "pj": 12,
+        "pg": 8,
+        "pp": 4,
+        "pf": 904,
+        "pc": 861,
+        "pt": 43,
+        "racha": "66,7%"
+      },
+      {
+        "pos": 5,
         "team": "C.B. LAS ROZAS",
         "pj": 12,
         "pg": 8,
@@ -2559,18 +2570,18 @@
         "racha": "66,7%"
       },
       {
-        "pos": 5,
-        "team": "EL VENTERO CBV",
-        "pj": 11,
+        "pos": 6,
+        "team": "BASKET GLOBALCAJA QUINTANAR",
+        "pj": 12,
         "pg": 7,
-        "pp": 4,
-        "pf": 787,
-        "pc": 759,
-        "pt": 28,
-        "racha": "63,6%"
+        "pp": 5,
+        "pf": 924,
+        "pc": 821,
+        "pt": 103,
+        "racha": "58,3%"
       },
       {
-        "pos": 6,
+        "pos": 7,
         "team": "STOP BIOGÁS TOBARRA",
         "pj": 12,
         "pg": 7,
@@ -2581,29 +2592,7 @@
         "racha": "58,3%"
       },
       {
-        "pos": 7,
-        "team": "BASKET GLOBALCAJA QUINTANAR",
-        "pj": 11,
-        "pg": 6,
-        "pp": 5,
-        "pf": 844,
-        "pc": 754,
-        "pt": 90,
-        "racha": "54,5%"
-      },
-      {
         "pos": 8,
-        "team": "C. D. MENSAJERO ISLA DE LA PALMA",
-        "pj": 11,
-        "pg": 6,
-        "pp": 5,
-        "pf": 825,
-        "pc": 835,
-        "pt": -10,
-        "racha": "54,5%"
-      },
-      {
-        "pos": 9,
         "team": "CB ARIDANE",
         "pj": 12,
         "pg": 6,
@@ -2614,26 +2603,37 @@
         "racha": "50,0%"
       },
       {
+        "pos": 9,
+        "team": "C. D. MENSAJERO ISLA DE LA PALMA",
+        "pj": 12,
+        "pg": 6,
+        "pp": 6,
+        "pf": 892,
+        "pc": 915,
+        "pt": -23,
+        "racha": "50,0%"
+      },
+      {
         "pos": 10,
         "team": "CESUR DISTRITO OLIMPICO",
-        "pj": 11,
+        "pj": 12,
         "pg": 5,
-        "pp": 6,
-        "pf": 828,
-        "pc": 845,
-        "pt": -17,
-        "racha": "45,5%"
+        "pp": 7,
+        "pf": 904,
+        "pc": 942,
+        "pt": -38,
+        "racha": "41,7%"
       },
       {
         "pos": 11,
         "team": "EB FELIPE ANTÓN",
-        "pj": 11,
-        "pg": 3,
+        "pj": 12,
+        "pg": 4,
         "pp": 8,
-        "pf": 836,
-        "pc": 907,
-        "pt": -71,
-        "racha": "27,3%"
+        "pf": 933,
+        "pc": 983,
+        "pt": -50,
+        "racha": "33,3%"
       },
       {
         "pos": 12,
