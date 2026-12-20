@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:56:00+01:00",
+  "updated": "2026-12-20T15:22:00+01:00",
   "teams": [
     "AG MOVIALSA QUALITYSPORT CRIPTANA",
     "ARISTOS PARTIZÁN DE FUENLABRADA",
@@ -916,9 +916,9 @@
           "ko": "2026-12-20T11:00:00+01:00",
           "home": "BASKET GLOBALCAJA QUINTANAR",
           "away": "C. D. MENSAJERO ISLA DE LA PALMA",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 80,
+          "sa": 67,
+          "st": "final",
           "venue": "PABELLÓN ANGEL LANCHO, Quintanar del Rey (Cuenca)"
         },
         {
@@ -926,9 +926,9 @@
           "ko": "2026-12-20T12:00:00+01:00",
           "home": "EL VENTERO CBV",
           "away": "C.B. DADARMO DE GÜIMAR",
-          "sh": null,
-          "sa": null,
-          "st": "pendiente",
+          "sh": 84,
+          "sa": 61,
+          "st": "final",
           "venue": "Pabellón Municipal del Barrio de los Pintores, Villarrobledo (Albacete)"
         }
       ]
